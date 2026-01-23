@@ -1,16 +1,21 @@
 body {
-  font-family: Arial, sans-serif;
-  text-align: center;
-  background-color: #0d1117;
-  color: #ffffff;
   margin: 0;
-  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0f1a;
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  margin: 10px 0;
 }
 
 #map {
-  height: 500px;
-  width: 90%;
-  max-width: 800px;
-  margin: 20px auto;
-  border-radius: 10px;
+  height: 500px;   /* REQUIRED */
+  width: 100%;
+}
+
+#coordinates {
+  margin-top: 10px;
+  font-size: 16px;
 }
